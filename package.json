@@ -5,11 +5,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lzhaixuexi/dsh-kaoyan-plan.git"
+    "url": "git+https://github.com/HANK1N9/dsh-kaoyan-plan.git"
   },
-  "homepage": "https://github.com/lzhaixuexi/dsh-kaoyan-plan#readme",
+  "homepage": "https://github.com/HANK1N9/dsh-kaoyan-plan#readme",
   "bugs": {
-    "url": "https://github.com/lzhaixuexi/dsh-kaoyan-plan/issues"
+    "url": "https://github.com/HANK1N9/dsh-kaoyan-plan/issues"
   },
   "keywords": [
     "dsh",
