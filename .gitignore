@@ -1,0 +1,8 @@
+# Local development and packaging artifacts
+node_modules/
+.npm-pack-cache/
+*.tgz
+
+# OS metadata
+.DS_Store
+Thumbs.db

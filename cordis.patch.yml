@@ -1,0 +1,3 @@
+- insert:
+    - id: kaoyan-plan
+      name: '@local/kaoyan-plan'
